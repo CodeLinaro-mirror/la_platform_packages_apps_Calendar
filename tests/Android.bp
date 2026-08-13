@@ -32,7 +32,7 @@ android_test {
         "android-common",
         "androidx.test.rules",
     ],
-    sdk_version: "23",
+    sdk_version: "24",
     // Test needed artifacts
     data: [
         ":Calendar",
